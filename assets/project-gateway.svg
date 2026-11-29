@@ -48,7 +48,7 @@
     <circle cx="60" cy="98" r="4" fill="#0f172a"/>
     <line x1="60" y1="102" x2="60" y2="108" stroke="#0f172a" stroke-width="2.5"/>
 
-    <text x="60" y="145" text-anchor="middle" fill="#f472b6" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700">JWT AUTH</text>
+    <text x="60" y="145" text-anchor="middle" fill="#f472b6" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700">GATEWAY</text>
   </g>
 
   <!-- Routed Internal Services (Right) -->

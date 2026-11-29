@@ -47,7 +47,7 @@
     <text x="40" y="60" text-anchor="middle" fill="#e2e8f0" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700">PRODUCER</text>
   </g>
 
-  <!-- Cluster Node 2: Kafka / Stream Broker (Center) -->
+  <!-- Cluster Node 2: Stream Broker (Center) -->
   <g transform="translate(240, 60)">
     <rect width="120" height="80" rx="12" fill="#1e293b" stroke="#818cf8" stroke-width="2" filter="url(#distGlow)"/>
     <rect x="15" y="15" width="90" height="18" rx="4" fill="#312e81"/>

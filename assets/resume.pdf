@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 1891 >>
+<< /Length 1847 >>
 stream
 BT
 /F1 22 Tf
@@ -36,9 +36,9 @@ BT
 (CORE CAPABILITIES) Tj
 0 -16 Td
 /F2 10 Tf
-(- Python: Web APIs (FastAPI, Flask), Asyncio, AI/ML foundations, data analysis, PyTest.) Tj
+(- Python: Web APIs, Asyncio, AI/ML foundations, data analysis, PyTest scripting.) Tj
 0 -13 Td
-(- Golang: Concurrency & goroutines, channel synchronization, HTTP REST APIs, clean idiomatic Go.) Tj
+(- Golang: Concurrency & goroutines, channel synchronization, HTTP REST handlers, clean idiomatic Go.) Tj
 
 0 -25 Td
 /F1 13 Tf
@@ -61,16 +61,16 @@ BT
 (FEATURED PROJECTS) Tj
 0 -16 Td
 /F1 11 Tf
-(CloudScale Event Engine (Golang, Concurrency, Docker)) Tj
+(CloudScale (Golang, Concurrency, Docker)) Tj
 0 -13 Td
 /F2 9.5 Tf
 (High-throughput distributed event streaming platform built with Golang channels & goroutines.) Tj
 0 -16 Td
 /F1 11 Tf
-(Nexus Observability Telemetry Matrix (Python, FastAPI, Prometheus)) Tj
+(Nexus Observability (Python, Telemetry Metrics)) Tj
 0 -13 Td
 /F2 9.5 Tf
-(Real-time microservices latency monitor tracking P99 latencies under 10ms with automated tests.) Tj
+(Real-time microservices latency monitor tracking P99 latencies under 10ms with Python.) Tj
 ET
 endstream
 endobj
@@ -87,10 +87,10 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000251 00000 n 
-0000002194 00000 n 
-0000002269 00000 n 
+0000002150 00000 n 
+0000002225 00000 n 
 trailer
 << /Size 7 /Root 1 0 R >>
 startxref
-2339
+2295
 %%EOF
