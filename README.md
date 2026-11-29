@@ -5,25 +5,25 @@ A high-impact, editorial developer portfolio built strictly with **pure HTML5 an
 
 ---
 
-## 🎨 Design System & Atelier Design Aesthetics
+## 👨‍💻 Engineer Profile
 
-- **Alternating Contrast Sections**:
-  - `.bg-reverse`: High-contrast stark black (`#111111`) with crisp off-white text.
-  - `.bg-grey`: Clean, refined warm grey (`#f2f2f2`) with deep charcoal typography.
-  - `.bg-white`: Crisp white editorial manifesto section.
-- **Signature Circular Rotating "Macaron" Badge**:
-  - Spinning circular SVG stamp (`• SERIOUS CODE • BORN FROM CURIOSITY • DHANRAJ SINGH`) with central `<DS/>` monogram.
-- **Dynamic Text Switching Headline**:
-  - Editorial title: *"I architect [Systems / Backends / Pipelines / APIs] with relentless precision."* with smooth CSS-only word switching.
-- **Atelier Editorial Manifesto**:
-  - Large three-word lead: *"Architect. Optimize. Resonate."* paired with agency-style numbered metric counters (`01`, `02`, `03`, `04`).
-- **Alternating Asymmetrical Case Studies (`.home-work`)**:
-  - Numbered project entries with custom architectural SVG diagrams, tags, and underlined view links.
-- **High-Contrast Capabilities Grid (`section-listing-services`)**:
-  - Multi-column horizontal service lists mirroring Atelier's *"What we do"* design.
-- **Signature Call to Action Banner (`section-cta`)**:
-  - *"Starting a new project? Let's create great things together."* with flip button interaction.
-- **Instant Resume Access**: Pre-bundled authentic PDF resume (`assets/Dhanraj_Singh_Resume.pdf`).
+- **Name**: Dhanraj Singh
+- **Education**: B.Tech in Computer Science & Artificial Intelligence / Machine Learning (CS-AI/ML), **Newton School of Technology (2026–2030)**
+- **Core Capabilities**: Python, Golang, Automated CI/CD with GitHub Actions
+- **Email**: [dhanrajsingh4607@gmail.com](mailto:dhanrajsingh4607@gmail.com)
+- **LinkedIn**: [linkedin.com/in/dhanraj-singh-0a7b6330b](https://www.linkedin.com/in/dhanraj-singh-0a7b6330b/)
+- **GitHub**: [github.com/Dhanraj-singh1](https://github.com/Dhanraj-singh1)
+
+---
+
+## 🎨 Interactive Micro-Animations & Design Highlights
+
+- **Eye-Catching Light-Sweep Glare**: Hovering over any case study card triggers a smooth diagonal light glare sweep and dynamic 3D scale lift (`scale(1.01)` and ambient glow).
+- **Interactive Rotating Macaron**: The signature circular badge speeds up its rotation from 16s down to 5s on hover, with glowing mint drop-shadows.
+- **Service Row Slide & Indicator**: Hovering over any capability row activates a glowing vertical mint bar with a smooth indent transition (`padding-left: 32px`).
+- **Interactive Tags & Buttons**: Tags pop on hover (`translateY(-3px) scale(1.08)`), while buttons feature magnetic spring scaling and glow shadows.
+- **Numbered Stats Elevation**: Stat counters in the About section elevate smoothly with soft background shifts.
+- **Pure CSS Project Filter**: Instant zero-JS filtering powered by modern CSS `:has()` parent selectors.
 
 ---
 
@@ -33,9 +33,9 @@ A high-impact, editorial developer portfolio built strictly with **pure HTML5 an
 Portfolio/
 ├── index.html                       # Semantic HTML5 document (Atelier Design structure)
 ├── css/
-│   └── styles.css                   # Rubik & Space Grotesk design system
+│   └── styles.css                   # Rubik & Space Grotesk styling + hover animations
 ├── assets/
-│   ├── Dhanraj_Singh_Resume.pdf     # Valid 1-page software engineer resume
+│   ├── Dhanraj_Singh_Resume.pdf     # Updated 1-page PDF resume
 │   ├── resume.pdf                   # Alias for resume download
 │   ├── hero-illustration.svg        # 3D isometric system graphic
 │   ├── about-avatar.svg             # Aesthetic avatar with orbital rings
@@ -64,14 +64,14 @@ python3 -m http.server 3000
 
 ## 🌐 Free Deployment (GitHub Pages)
 
-1. Push your changes to GitHub:
+1. Commit and push your changes:
    ```bash
    git add .
-   git commit -m "feat: redesign portfolio in Atelier Design agency aesthetic"
+   git commit -m "feat: add interactive hover animations and update profile details"
    git push origin main
    ```
-2. In your repository on GitHub, go to **Settings** → **Pages** → choose `main` branch → `/ (root)` → **Save**.
-3. Your site will be live worldwide in under 60 seconds!
+2. In your GitHub repository, go to **Settings** → **Pages** → choose `main` branch → `/ (root)` → **Save**.
+3. Your site is live worldwide in under 60 seconds!
 
 ---
 
