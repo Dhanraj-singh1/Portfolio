@@ -8,7 +8,7 @@ A high-impact, editorial developer portfolio built strictly with **pure HTML5 an
 ## 👨‍💻 Engineer Profile
 
 - **Name**: Dhanraj Singh
-- **Education**: B.Tech in Computer Science & Artificial Intelligence / Machine Learning (CS-AI/ML), **Newton School of Technology (2026–2030)**
+- **Education**: Currently in 1st Year, B.Tech in Computer Science & Artificial Intelligence / Machine Learning (CS-AI/ML), **Newton School of Technology (ADYPU) (2026–2030)**
 - **Core Capabilities**: Python, Golang, Automated CI/CD with GitHub Actions
 - **Email**: [dhanrajsingh4607@gmail.com](mailto:dhanrajsingh4607@gmail.com)
 - **LinkedIn**: [linkedin.com/in/dhanraj-singh-0a7b6330b](https://www.linkedin.com/in/dhanraj-singh-0a7b6330b/)
@@ -67,7 +67,7 @@ python3 -m http.server 3000
 1. Commit and push your changes:
    ```bash
    git add .
-   git commit -m "feat: add interactive hover animations and update profile details"
+   git commit -m "feat: add 1st year Newton School of Technology (ADYPU) affiliation"
    git push origin main
    ```
 2. In your GitHub repository, go to **Settings** → **Pages** → choose `main` branch → `/ (root)` → **Save**.
