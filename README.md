@@ -1,15 +1,15 @@
-# Dhanraj Singh — Software Engineer Portfolio
+# Dhanraj Singh — Student Developer Portfolio
 ### Inspired by the award-winning European creative digital agency [Atelier Design](https://atelierdesign.be/) (Brussels, Belgium).
 
-A high-impact, editorial developer portfolio built strictly with **pure HTML5 and CSS3** (zero JavaScript, zero framework dependencies, ultra-fast load time, 100% accessible).
+A high-impact, editorial developer portfolio built with semantic HTML5, modern CSS3, and an interactive glowing particle cursor trail.
 
 ---
 
-## 👨‍💻 Engineer Profile
+## 👨‍💻 Student Profile
 
 - **Name**: Dhanraj Singh
 - **Education**: Currently in 1st Year, B.Tech in Computer Science & Artificial Intelligence / Machine Learning (CS-AI/ML), **Newton School of Technology (ADYPU) (2026–2030)**
-- **Core Capabilities**: Python, Golang, Automated CI/CD with GitHub Actions
+- **Core Capabilities**: Python, Golang
 - **Email**: [dhanrajsingh4607@gmail.com](mailto:dhanrajsingh4607@gmail.com)
 - **LinkedIn**: [linkedin.com/in/dhanraj-singh-0a7b6330b](https://www.linkedin.com/in/dhanraj-singh-0a7b6330b/)
 - **GitHub**: [github.com/Dhanraj-singh1](https://github.com/Dhanraj-singh1)

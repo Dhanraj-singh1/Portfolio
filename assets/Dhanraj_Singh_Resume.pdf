@@ -9,7 +9,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
 endobj
 4 0 obj
-<< /Length 2146 >>
+<< /Length 1891 >>
 stream
 BT
 /F1 22 Tf
@@ -17,30 +17,28 @@ BT
 (DHANRAJ SINGH) Tj
 /F1 12 Tf
 0 -22 Td
-(Software Engineer | Python, Golang & Automated CI/CD with GitHub Actions) Tj
+(1st Year B.Tech CS-AI/ML Student | Newton School of Technology (ADYPU)) Tj
 /F2 9.5 Tf
 0 -16 Td
 (Email: dhanrajsingh4607@gmail.com | LinkedIn: linkedin.com/in/dhanraj-singh-0a7b6330b | GitHub: github.com/Dhanraj-singh1) Tj
 
 0 -30 Td
 /F1 13 Tf
-(PROFESSIONAL SUMMARY) Tj
+(PROFILE SUMMARY) Tj
 0 -16 Td
 /F2 10 Tf
-(Software Engineer currently in 1st Year of B.Tech in CS-AI/ML at Newton School of Technology (ADYPU).) Tj
+(First-year student pursuing B.Tech in Computer Science & Artificial Intelligence / Machine Learning (CS-AI/ML)) Tj
 0 -13 Td
-(Specialising in high-performance backends with Python & Golang, and automated deployment with GitHub Actions.) Tj
+(at Newton School of Technology (ADYPU). Eager learner passionate about coding with Python & Golang.) Tj
 
 0 -25 Td
 /F1 13 Tf
 (CORE CAPABILITIES) Tj
 0 -16 Td
 /F2 10 Tf
-(- Python: Backend Web APIs (FastAPI), Asyncio, AI/ML pipelines, algorithmic computing, PyTest automation.) Tj
+(- Python: Web APIs (FastAPI, Flask), Asyncio, AI/ML foundations, data analysis, PyTest.) Tj
 0 -13 Td
-(- Golang: High-concurrency microservices, goroutines, lock-free channel architecture, low-latency REST/gRPC.) Tj
-0 -13 Td
-(- Automated CI/CD with GitHub Actions: Continuous Integration, automated testing, Docker container builds, zero-downtime releases.) Tj
+(- Golang: Concurrency & goroutines, channel synchronization, HTTP REST APIs, clean idiomatic Go.) Tj
 
 0 -25 Td
 /F1 13 Tf
@@ -52,27 +50,27 @@ BT
 /F2 10 Tf
 (Currently in 1st Year | B.Tech in Computer Science & Artificial Intelligence / Machine Learning (CS-AI/ML)) Tj
 0 -13 Td
-(- Specializing in Artificial Intelligence, Machine Learning architectures, and algorithmic systems engineering.) Tj
+(- Specializing in Artificial Intelligence, Machine Learning foundations, and algorithmic problem solving.) Tj
 0 -13 Td
-(- Architecting production-grade backends using Python and Golang with clean, decoupled design patterns.) Tj
+(- Hands-on project development using Python and Golang with clean, decoupled design patterns.) Tj
 0 -13 Td
-(- Designing automated CI/CD deployment pipelines with GitHub Actions for automated test runs and deployments.) Tj
+(- Actively participating in student hackathons, coding workshops, and collaborative open-source builds.) Tj
 
 0 -25 Td
 /F1 13 Tf
 (FEATURED PROJECTS) Tj
 0 -16 Td
 /F1 11 Tf
-(CloudScale Event Engine (Golang, Kafka, Docker, GitHub Actions)) Tj
+(CloudScale Event Engine (Golang, Concurrency, Docker)) Tj
 0 -13 Td
 /F2 9.5 Tf
-(High-throughput distributed event streaming platform processing 1.2M+ events/sec with automated CI/CD pipeline.) Tj
+(High-throughput distributed event streaming platform built with Golang channels & goroutines.) Tj
 0 -16 Td
 /F1 11 Tf
-(Nexus Observability Telemetry Matrix (Python, FastAPI, GitHub Actions, Prometheus)) Tj
+(Nexus Observability Telemetry Matrix (Python, FastAPI, Prometheus)) Tj
 0 -13 Td
 /F2 9.5 Tf
-(Real-time microservices latency monitor tracking P99 latencies under 10ms with automated test suites.) Tj
+(Real-time microservices latency monitor tracking P99 latencies under 10ms with automated tests.) Tj
 ET
 endstream
 endobj
@@ -89,10 +87,10 @@ xref
 0000000058 00000 n 
 0000000115 00000 n 
 0000000251 00000 n 
-0000002449 00000 n 
-0000002524 00000 n 
+0000002194 00000 n 
+0000002269 00000 n 
 trailer
 << /Size 7 /Root 1 0 R >>
 startxref
-2594
+2339
 %%EOF
